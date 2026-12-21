@@ -291,6 +291,7 @@ Engineering](https://github.com/aishwaryanr/awesome-generative-ai-guide/blob/mai
 
 1. [Avoiding AI Harm](https://www.coursera.org/learn/avoiding-ai-harm) by Coursera
 2. [Developing AI Policy](https://www.coursera.org/learn/developing-ai-policy) by Coursera
+3. [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ---
 
